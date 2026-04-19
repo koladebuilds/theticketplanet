@@ -1,0 +1,140 @@
+/* H tag styling */
+h1, h2, h3 {
+    font-weight: 300;
+    letter-spacing: -0.02em;
+}
+
+h2 {
+    font-size: 2.2rem;
+    color: #1a2e3b;
+    margin-bottom: 0.5rem;
+}
+
+h3 {
+    font-size: 1.4rem;
+    color: #2a4a5a;
+    margin: 1.5rem 0 1rem;
+    border-left: 4px solid #8a5a44;
+    padding-left: 1rem;
+}
+
+h5 {
+    font-size: 0.8rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #7a5a4a;
+    margin-bottom: 0.25rem;
+}
+
+   .navv {
+        background: rgba(26, 46, 59, 0.98) !important;
+        backdrop-filter: blur(8px);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+    
+    .navv .navbar-brand {
+        color: white;
+        font-size: 1.2rem;
+        letter-spacing: 2px;
+        font-weight: 300;
+        margin-right: 2rem;
+    }
+    
+    .navv .nav-link {
+        color: rgba(255, 255, 255, 0.8);
+        font-size: 0.9rem;
+        font-weight: 300;
+        letter-spacing: 0.02em;
+        padding: 0.5rem 1rem !important;
+        transition: color 0.2s;
+    }
+    
+    .navv .nav-link:hover {
+        color: white;
+    }
+    
+    /* Search form styling */
+    .search-form .input-group {
+        /* this is the stuff you were asking about. check it out yourself, uncomment it and then comment out the other one that i notified below */
+        /* background-color: #f5f5f5;
+        color: #1e2a30; */
+        border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+        transition: border-color 0.2s;
+    }
+    
+    .search-form .input-group:hover,
+    .search-form .input-group:focus-within {
+        border-bottom-color: rgba(255, 255, 255, 0.6);
+    }
+    
+    .search-form .form-control {
+        /* this is the one you would comment out to see the change. just comment out the color. leave the other properties */
+        color: white;   
+        font-size: 0.9rem;
+        padding: 0.5rem 0;
+    }
+    
+    .search-form .form-control::placeholder {
+        color: rgba(255, 255, 255, 0.4);
+        font-weight: 300;
+    }
+    
+    .search-form .btn-link {
+        color: rgba(255, 255, 255, 0.4);
+        text-decoration: none;
+        padding: 0.5rem;
+    }
+    
+    .search-form .btn-link:hover {
+        color: white;
+    }
+    
+    /* Login/Signup buttons */
+    .nav-item .border-white-20 {
+        border-color: rgba(255, 255, 255, 0.2) !important;
+    }
+    
+    .nav-item .bg-white.text-dark {
+        background: white !important;
+        color: #1a2e3b !important;
+    }
+    
+    .nav-item .bg-white.text-dark:hover {
+        background: rgba(255, 255, 255, 0.9) !important;
+    }
+    
+    /* Dropdown menu */
+    .dropdown-menu {
+        margin-top: 0.5rem;
+        padding: 0.5rem 0;
+        border: none;
+        box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.2);
+    }
+    
+    .dropdown-item {
+        font-size: 0.85rem;
+        font-weight: 300;
+        color: #1e2a30;
+        transition: all 0.2s;
+    }
+    
+    .dropdown-item:hover {
+        background: #f5f5f5;
+        color: #1a2e3b;
+        padding-left: 1.8rem;
+    }
+    
+    .dropdown-divider {
+        opacity: 0.2;
+    }
+    
+    /* Toggler for mobile */
+    .navbar-toggler {
+        border-color: rgba(255, 255, 255, 0.2);
+    }
+    
+    .navbar-toggler-icon {
+        background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 0.8%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+    }
+    

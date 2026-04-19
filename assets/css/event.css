@@ -1,0 +1,216 @@
+/* Event Page Styles */
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+h1, h2, h3 {
+    font-weight: 300;
+    letter-spacing: -0.02em;
+}
+
+h2 {
+    font-size: 2.2rem;
+    color: #1a2e3b;
+    margin-bottom: 0.5rem;
+}
+
+h3 {
+    font-size: 1.4rem;
+    color: #2a4a5a;
+    margin: 1.5rem 0 1rem;
+    border-left: 4px solid #8a5a44;
+    padding-left: 1rem;
+}
+
+h5 {
+    font-size: 0.8rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #7a5a4a;
+    margin-bottom: 0.25rem;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #ffffff;
+    color: #1e2a30;
+}
+
+.navv {
+    background: #1a2e3b;
+    min-height: 70px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+}
+
+.navv a {
+    color: #f0f0f0;
+    font-weight: 300;
+    letter-spacing: 0.02em;
+    transition: color 0.2s;
+}
+
+.navv a:hover {
+    color: white;
+}
+
+.cont {
+    background: #ffffff;
+    padding-bottom: 80px;
+}
+
+/* Cards */
+.type {
+    border: none;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 15px 30px -15px rgba(0, 0, 0, 0.08);
+    padding: 2rem;
+    margin-bottom: 2rem;
+}
+
+.type.shadow {
+    box-shadow: 0 20px 35px -20px rgba(0, 0, 0, 0.1);
+}
+
+/* Movie poster area */
+.first {
+    margin-top: 90px;
+}
+
+img.img-fluid {
+    border-radius: 20px;
+    box-shadow: 0 30px 40px -20px rgba(0, 0, 0, 0.3);
+}
+
+/* Form selects */
+.form-select {
+    font-family: 'Inter', sans-serif;
+    border: 1.5px solid #eaeae5;
+    border-radius: 40px;
+    padding: 0.8rem 1.2rem;
+    font-size: 0.95rem;
+    font-weight: 300;
+    background-color: white;
+    margin-top: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.form-select:focus {
+    border-color: #1a2e3b;
+    box-shadow: 0 0 0 3px rgba(26, 46, 59, 0.05);
+}
+
+/* Ticket card */
+.card {
+    border: none;
+    border-radius: 20px;
+    background: #faf9f7;
+    padding: 1rem;
+}
+
+.card .card-title {
+    font-size: 2rem;
+    font-weight: 300;
+    color: #1a2e3b;
+}
+
+.btn-outline-info {
+    border: 1.5px solid #1a2e3b;
+    color: #1a2e3b;
+    border-radius: 40px;
+    padding: 0.8rem 2rem;
+    font-size: 0.85rem;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    transition: all 0.3s;
+}
+
+.btn-outline-info:hover {
+    background: #1a2e3b;
+    color: white;
+    border-color: #1a2e3b;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px -10px rgba(26, 46, 59, 0.3);
+}
+
+.btn-info {
+    background: #1a2e3b;
+    border: none;
+    border-radius: 40px;
+    padding: 0.8rem 2rem;
+    font-size: 0.85rem;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: white;
+}
+
+.btn-info:hover {
+    background: #0f1e27;
+}
+
+/* Map */
+iframe {
+    border-radius: 16px;
+    width: 100%;
+    height: 300px;
+    margin-top: 1rem;
+}
+
+/* Footer */
+hr {
+    opacity: 0.2;
+    margin: 2rem 0 1.5rem;
+}
+
+.footer-links p {
+    font-size: 0.9rem;
+    color: #5a5a5a;
+    line-height: 1.8;
+}
+
+.footer-links strong {
+    color: #1a2e3b;
+    font-weight: 500;
+}
+
+.footer-links a {
+    color: #7a5a4a;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.footer-links a:hover {
+    color: #1a2e3b;
+    text-decoration: underline;
+}
+
+/* Fixed bottom bar */
+.jack {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px);
+    border-top: 1px solid #f0eae4;
+    padding: 0.5rem 0;
+    z-index: 1000;
+}
+
+.navbar-brand {
+    font-size: 1.8rem;
+    font-weight: 300;
+    color: #1a2e3b;
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+    .type {
+        padding: 1.5rem;
+    }
+
+    h2 {
+        font-size: 1.8rem;
+    }
+}

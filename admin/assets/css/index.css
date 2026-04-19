@@ -1,0 +1,483 @@
+/* Index Page Styles */
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+
+
+h1, h2, h3 {
+    font-weight: 300;
+    letter-spacing: -0.02em;
+}
+
+h2 {
+    font-size: 2.2rem;
+    color: #1a2e3b;
+    margin-bottom: 0.5rem;
+}
+
+h3 {
+    font-size: 1.4rem;
+    color: #2a4a5a;
+    margin: 1.5rem 0 1rem;
+    border-left: 4px solid #8a5a44;
+    padding-left: 1rem;
+}
+
+h5 {
+    font-size: 0.8rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #7a5a4a;
+    margin-bottom: 0.25rem;
+}
+
+.primary-button {
+    background-color: rgb(11, 92, 105);
+    color: white;
+}
+
+.section-heading {
+    color: rgb(11, 92, 105);
+}
+
+p {
+    margin: 0;
+    padding: 0;
+    font-family: "Noto Sans", sans-serif;
+    font-optical-sizing: auto;
+}
+
+.bgimage {
+    min-height: 550px;
+    align-content: center;
+    background-image: linear-gradient(to left, rgba(0,0,0,0.7)), url(../../images/event.jpg);
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.bgimage h1 {
+    font-size: 2.5rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.bgimage h3 {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.category-circle {
+    width: 160px;
+    height: 160px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    align-content: center;
+    border: 2px solid rgb(3, 6, 43);
+    min-height: 100px;
+    margin-bottom: 2rem;
+}
+
+.category-circle a {
+    text-decoration: none;
+    color: black;
+}
+
+/* Professional Category Styling */
+.categories-section {
+    padding: 4rem 2rem;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e8eef5 100%);
+}
+
+.category-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 2.5rem;
+}
+
+.category-link {
+    text-decoration: none;
+    width: 100%;
+    height: 100%;
+}
+
+.category-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 180px;
+    padding: 1.5rem;
+    border-radius: 16px;
+    background: white;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+    border: 2px solid rgba(11, 92, 105, 0.1);
+}
+
+.category-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(11, 92, 105, 0.05) 0%, rgba(68, 19, 19, 0.05) 100%);
+    transition: opacity 0.35s ease;
+    opacity: 0;
+    z-index: 0;
+}
+
+.category-card:hover::before {
+    opacity: 1;
+}
+
+.category-card:hover {
+    transform: translateY(-12px) scale(1.02);
+    box-shadow: 0 12px 32px rgba(11, 92, 105, 0.18);
+    border-color: rgba(11, 92, 105, 0.3);
+}
+
+.category-icon-wrapper {
+    position: relative;
+    z-index: 2;
+    margin-bottom: 0.75rem;
+    width: 70px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    background: linear-gradient(135deg, rgb(11, 92, 105) 0%, rgb(41, 128, 145) 100%);
+    transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.category-card:hover .category-icon-wrapper {
+    transform: rotate(-8deg) scale(1.1);
+    box-shadow: 0 8px 20px rgba(11, 92, 105, 0.35);
+}
+
+.category-icon-wrapper i {
+    font-size: 2rem;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.category-name {
+    position: relative;
+    z-index: 2;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: rgb(11, 92, 105);
+    text-align: center;
+    letter-spacing: 0.5px;
+    margin: 0;
+    line-height: 1.3;
+    transition: color 0.35s ease;
+}
+
+.category-card:hover .category-name {
+    color: rgb(41, 128, 145);
+}
+
+.feature-showcase {
+    position: relative;
+    margin-bottom: -200px;
+}
+
+.events-container {
+    margin-top: 250px;
+}
+
+.feature-content {
+    text-align: center;
+    padding-top: 70px;
+}
+
+.feature-content a {
+    text-decoration: none;
+    color: rgb(108, 19, 19);
+}
+
+.feature-content a:hover {
+    text-decoration: underline;
+    color: black;
+}
+
+.ticket-availability {
+    display: inline-block;
+    margin-left: 1rem;
+}
+
+.event-card {
+    color: #000000;
+    display: inline-block;
+    padding: 0;
+    border: none;
+    border-radius: 16px;
+    overflow: hidden;
+    background: white;
+    height: 100%;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.event-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+.event-card-link {
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.event-card .card-img-top {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    display: block;
+}
+
+.event-card .card-body {
+    padding: 1.25rem;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.event-card h5 {
+    margin: 0 0 0.75rem 0;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #1a2e3b;
+    line-height: 1.4;
+    text-transform: none;
+    letter-spacing: 0;
+}
+
+.event-card .card-text {
+    margin: 0.5rem 0;
+    font-size: 0.9rem;
+    color: #555;
+    line-height: 1.5;
+}
+
+.event-card .price-section {
+    display: flex;
+    align-items: baseline;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.event-card .event-price {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #1a2e3b;
+    text-transform: none;
+}
+
+.event-card .ticket-availability {
+    display: inline-block;
+    margin-left: 0;
+    background: #f0f0f0;
+    color: #666;
+    padding: 0.35rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.event-card .event-details {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.event-card .event-time,
+.event-card .event-date {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.85rem;
+    color: #666;
+}
+
+.event-card .event-time i,
+.event-card .event-date i {
+    width: 16px;
+    color: #8a5a44;
+}
+
+.primary-button:hover {
+    background-color: black;
+    color: white;
+}
+
+/* Responsive adjustments for tablets */
+@media (max-width: 768px) {
+    .bgimage {
+        min-height: 400px;
+    }
+
+    .bgimage h1 {
+        font-size: 1.8rem;
+    }
+
+    .bgimage h3 {
+        font-size: 1.2rem;
+    }
+
+    .feature-showcase {
+        margin-bottom: 0;
+        padding: 2rem 0;
+    }
+
+    .feature-content {
+        padding-top: 2rem;
+        text-align: left;
+    }
+
+    .events-container {
+        margin-top: 2rem;
+    }
+
+    .category-wrapper {
+        padding: 0 1rem !important;
+    }
+
+    .category-circle {
+        width: 140px;
+        height: 140px;
+        margin: 0 auto 1.5rem;
+    }
+
+    .category-icon {
+        font-size: 60px;
+    }
+}
+
+/* Responsive adjustments for mobile */
+@media (max-width: 576px) {
+    .bgimage {
+        min-height: 350px;
+        background-image: linear-gradient(to left, rgba(0,0,0,0.8)), url(../../images/event.jpg);
+    }
+
+    .bgimage h1 {
+        font-size: 1.5rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .bgimage h3 {
+        font-size: 1rem;
+        margin-bottom: 1rem;
+    }
+
+    .primary-button {
+        padding: 0.5rem 1.5rem;
+        font-size: 0.9rem;
+    }
+
+    .row {
+        margin-left: -0.5rem !important;
+        margin-right: -0.5rem !important;
+    }
+
+    .col-md-12,
+    .col-md-3,
+    .col-md-2,
+    .col-md-7,
+    .col-md-4,
+    [class*='col-'] {
+        padding-left: 0.5rem !important;
+        padding-right: 0.5rem !important;
+    }
+
+    .p-5 {
+        padding: 1.5rem !important;
+    }
+
+    .category-circle {
+        width: 120px;
+        height: 120px;
+        margin: 0 auto 1rem;
+    }
+
+    .category-icon {
+        font-size: 50px;
+    }
+
+    .feature-content {
+        padding-top: 1.5rem;
+        text-align: center;
+    }
+
+    .feature-content h1 {
+        font-size: 1.5rem;
+    }
+
+    .feature-showcase img {
+        margin-bottom: 2rem;
+    }
+
+    .events-container {
+        margin-top: 1rem;
+    }
+
+    .event-card {
+        margin-bottom: 1rem;
+    }
+
+    .event-card .card-img-top {
+        height: 200px;
+    }
+
+    .event-card .card-body {
+        padding: 1rem;
+    }
+
+    .event-card h5 {
+        font-size: 1rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .event-card .price-section {
+        margin-bottom: 0.75rem;
+        padding-bottom: 0.75rem;
+    }
+
+    .event-card .event-price {
+        font-size: 1.4rem;
+    }
+
+    .ticket-availability {
+        display: block;
+        margin-left: 0;
+        margin-top: 0.5rem;
+    }
+
+    .card-text {
+        font-size: 0.85rem;
+    }
+
+    .mb-5 {
+        margin-bottom: 1.5rem !important;
+    }
+}
